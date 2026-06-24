@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="../Api.Consumer/Api.Consumer.csproj" Id="67dc1f69-dfb7-4e2f-80fc-ea7105e7d8b6" />
+  <Project Path="../miapp.MVC.seguro/miapp.MVC.Seguro.csproj" Id="55280576-024f-46df-bffe-258b7a42e2e3" />
+  <Project Path="../Miapp.Test/Miapp.Test.csproj" Id="7b00de9f-2b2d-43da-bde1-6b1ccb4589be" />
+  <Project Path="../MiAppUTN.Modelos/MiAppUTN.Modelos.csproj" Id="25af59a7-bd83-41a4-927b-17f5960e6e0c" />
+  <Project Path="../MVC.UTN.001/MVC.UTN.001.csproj" Id="eb78d0ca-0ab3-4c07-9c94-261e5e5c3a80" />
+  <Project Path="MIAPI.UTN.001.csproj" />
+</Solution>
